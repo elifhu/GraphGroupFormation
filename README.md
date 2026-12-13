@@ -85,3 +85,10 @@ and one column per assessment component, identified by CID only, together
 with a binary sensitive-attribute matrix. Access to the underlying records
 is restricted; contact the maintainers before working with any real cohort
 file.
+
+## Acknowledgements
+
+The spectral baseline in `main.py`, `src/`, and `configs/` builds on the
+grouping system of Jenkins et al. (2026), originally developed by
+Alexander Jenkins in the Department of Electrical and Electronic
+Engineering at Imperial College London.
