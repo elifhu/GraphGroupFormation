@@ -1,5 +1,7 @@
 # Deep Graph Anticlustering for Fair Student Group Formation
 
+Extended version of the IAAI-27 paper, including all appendices: [PDF](DeepGraphAnticlustering_IAAI27_extended.pdf)
+
 Forming tutorial groups that are skill-diverse inside, comparable to one
 another, and demographically fair is a combinatorially hard allocation
 problem. This repository implements *deep graph anticlustering*, which
