@@ -1,6 +1,6 @@
 # Deep Graph Anticlustering for Fair Student Group Formation
 
-Extended version of the IAAI-27 paper, including all appendices: [PDF](DeepGraphAnticlustering_IAAI27_extended.pdf)
+Extended version of the IAAI-27 paper, including all appendices: [arXiv:2612.22471](https://arxiv.org/abs/2612.22471) | [PDF](DeepGraphAnticlustering_IAAI27_extended.pdf)
 
 Forming tutorial groups that are skill-diverse inside, comparable to one
 another, and demographically fair is a combinatorially hard allocation
@@ -92,3 +92,14 @@ The spectral baseline in `main.py`, `src/`, and `configs/` builds on the
 grouping system of Jenkins et al. (2026), originally developed by
 Alexander Jenkins in the Department of Electrical and Electronic
 Engineering at Imperial College London.
+
+## Citation
+
+```bibtex
+@article{hucumenoglu2026opposites,
+  title   = {Opposites Attract: Deep Graph Anticlustering for Fair Student Group Formation},
+  author  = {Hucumenoglu, Elif and Chiu, Ching-En and Rainbow, Emma and Akhtar, Zohaib and Jaimoukha, Imad and Mandic, Danimir and Mandic, Danilo P.},
+  journal = {arXiv preprint arXiv:2612.22471},
+  year    = {2026}
+}
+```
